@@ -1,6 +1,7 @@
 # insertsize
 
 [![GitHub release](https://img.shields.io/github/v/release/grenaud/insertsize)](https://github.com/grenaud/insertsize/releases/latest)
+[![Ubuntu PPA](https://img.shields.io/badge/Ubuntu%20PPA-grenaud%2Finsertsize-E95420.svg?logo=ubuntu&logoColor=white)](https://launchpad.net/~grenaud/+archive/ubuntu/insertsize)
 [![License](https://img.shields.io/github/license/grenaud/insertsize)](LICENSE)
 [![How to cite](https://img.shields.io/badge/how%20to-cite-blue.svg)](#how-to-cite)
 
@@ -17,6 +18,16 @@ To check the build against the small test set in `test/`:
     make test
 
 See [test/README.md](test/README.md) for what the test data covers.
+
+## Install on Ubuntu
+
+On Ubuntu 24.04 LTS (noble), install insertsize from the author's [Launchpad PPA](https://launchpad.net/~grenaud/+archive/ubuntu/insertsize):
+
+    sudo add-apt-repository ppa:grenaud/insertsize
+    sudo apt update
+    sudo apt install insertsize
+
+The package installs the `insize` command and `insize-plot`, the plotting script.
 
 ## How to cite
 
