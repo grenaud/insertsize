@@ -21,7 +21,7 @@ See [test/README.md](test/README.md) for what the test data covers.
 
 ## Install on Ubuntu
 
-On Ubuntu 24.04 LTS (noble), install insertsize from the author's [Launchpad PPA](https://launchpad.net/~grenaud/+archive/ubuntu/insertsize):
+On Ubuntu 24.04 LTS (noble) and 26.04 (resolute), install insertsize from the author's [Launchpad PPA](https://launchpad.net/~grenaud/+archive/ubuntu/insertsize):
 
     sudo add-apt-repository ppa:grenaud/insertsize
     sudo apt update
