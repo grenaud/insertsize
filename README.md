@@ -1,6 +1,8 @@
 # insertsize
 
 [![GitHub release](https://img.shields.io/github/v/release/grenaud/insertsize)](https://github.com/grenaud/insertsize/releases/latest)
+[![install with bioconda](https://img.shields.io/conda/vn/bioconda/insertsize.svg?label=bioconda&color=brightgreen)](https://bioconda.github.io/recipes/insertsize/README.html)
+[![Bioconda downloads](https://img.shields.io/conda/dn/bioconda/insertsize.svg?label=bioconda%20downloads)](https://anaconda.org/bioconda/insertsize)
 [![Ubuntu PPA](https://img.shields.io/badge/Ubuntu%20PPA-grenaud%2Finsertsize-E95420.svg?logo=ubuntu&logoColor=white)](https://launchpad.net/~grenaud/+archive/ubuntu/insertsize)
 [![License](https://img.shields.io/github/license/grenaud/insertsize)](LICENSE)
 [![How to cite](https://img.shields.io/badge/how%20to-cite-blue.svg)](#how-to-cite)
@@ -18,6 +20,12 @@ To check the build against the small test set in `test/`:
     make test
 
 See [test/README.md](test/README.md) for what the test data covers.
+
+## Install with Bioconda
+
+On Linux x86-64 with [Bioconda](https://bioconda.github.io/) set up:
+
+    conda install -c bioconda insertsize
 
 ## Install on Ubuntu
 
