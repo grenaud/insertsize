@@ -4,6 +4,7 @@
 [![install with bioconda](https://img.shields.io/conda/vn/bioconda/insertsize.svg?label=bioconda&color=brightgreen)](https://bioconda.github.io/recipes/insertsize/README.html)
 [![Bioconda downloads](https://img.shields.io/conda/dn/bioconda/insertsize.svg?label=bioconda%20downloads)](https://anaconda.org/bioconda/insertsize)
 [![Ubuntu PPA](https://img.shields.io/badge/Ubuntu%20PPA-grenaud%2Finsertsize-E95420.svg?logo=ubuntu&logoColor=white)](https://launchpad.net/~grenaud/+archive/ubuntu/insertsize)
+[![nf-core module](https://img.shields.io/badge/nf--core-module-24B064.svg)](https://nf-co.re/modules/insertsize)
 [![License](https://img.shields.io/github/license/grenaud/insertsize)](LICENSE)
 [![How to cite](https://img.shields.io/badge/how%20to-cite-blue.svg)](#how-to-cite)
 
@@ -26,6 +27,12 @@ See [test/README.md](test/README.md) for what the test data covers.
 On Linux x86-64 with [Bioconda](https://bioconda.github.io/) set up:
 
     conda install -c bioconda insertsize
+
+## Install with Homebrew
+
+On macOS or Linux with [Homebrew](https://brew.sh/):
+
+    brew install grenaud/tap/insertsize
 
 ## Install on Ubuntu
 
